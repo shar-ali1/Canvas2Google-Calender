@@ -1,0 +1,72 @@
+classes:
+  - name: "CS 141: LCD Program Design II"
+    location: "180G Thomas Beckham Hall"
+    days: ["MO", "WE", "FR"]
+    start_time: "12:00"
+    end_time: "12:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "CS 141: LBD Program Design II"
+    location: "2263 Science & Engineering Lab East"
+    days: ["TU"]
+    start_time: "11:00"
+    end_time: "11:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "CS 151: LEC Foundations of Computing"
+    location: "1426 Comp Des Research & Learn Ctr"
+    days: ["MO", "WE", "FR"]
+    start_time: "10:00"
+    end_time: "10:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "CS 151: DIS Foundations of Computing"
+    location: "2409 Comp Des Research & Learn Ctr"
+    days: ["TU"]
+    start_time: "10:00"
+    end_time: "10:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "ENGR 101: LCD CS Success Seminar - Transfer"
+    location: "180E Thomas Beckham Hall"
+    days: ["WE"]
+    start_time: "11:00"
+    end_time: "11:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "MATH 210: LEC Calculus III"
+    location: "D002 Lecture Center Building D"
+    days: ["MO", "WE", "FR"]
+    start_time: "08:00"
+    end_time: "08:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "MATH 210: DIS Calculus III"
+    location: "216 Stevenson Hall"
+    days: ["TU"]
+    start_time: "09:00"
+    end_time: "09:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "MATH 218: LCD Applied Linear Algebra"
+    location: "B101 Lecture Center Building B"
+    days: ["MO", "WE", "FR"]
+    start_time: "09:00"
+    end_time: "09:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"
+
+  - name: "STAT 381: LCD Applied Statistical Methods I"
+    location: "230 Science & Engineering South"
+    days: ["MO", "WE", "FR"]
+    start_time: "13:00"
+    end_time: "13:50"
+    semester_start: "2026-08-25"
+    semester_end: "2026-12-11"

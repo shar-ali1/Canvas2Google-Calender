@@ -1,0 +1,15 @@
+canvas:
+  # Canvas iCalendar feed URL (no API token needed)
+  feed_url: "https://canvas.uic.edu/feeds/calendars/user_iqvzpMUupU0DfjvtTJS9G4brp20TLo8qdNYc7aOF.ics"
+  # How far back/forward to pull, in days. Lookback catches anything
+  # you missed if the sync didn't run for a while.
+  lookback_days: 7
+  lookahead_days: 120
+
+google:
+  # "primary" syncs to your main calendar. Better: create a dedicated
+  # calendar in Google Calendar first and paste its Calendar ID here
+  # (Settings > [calendar name] > Integrate calendar > Calendar ID).
+  calendar_id: "primary"
+  credentials_file: "credentials.json"
+  token_file: "token.json"

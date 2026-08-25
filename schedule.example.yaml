@@ -1,0 +1,18 @@
+# One entry per class. days uses two-letter RRULE codes:
+# MO TU WE TH FR SA SU
+classes:
+  - name: "CS 251 - Data Structures"
+    location: "SEO 1000"
+    days: ["MO", "WE", "FR"]
+    start_time: "10:00"      # 24h HH:MM
+    end_time: "10:50"
+    semester_start: "2026-08-24"   # YYYY-MM-DD, first day of classes
+    semester_end: "2026-12-11"     # YYYY-MM-DD, last day of classes
+
+  - name: "CS 341 - Computer Organization"
+    location: "LC A2"
+    days: ["TU", "TH"]
+    start_time: "12:30"
+    end_time: "13:45"
+    semester_start: "2026-08-24"
+    semester_end: "2026-12-11"
